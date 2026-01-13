@@ -1,0 +1,46 @@
+{
+  "name": "jbai-cli",
+  "version": "1.0.0",
+  "description": "CLI wrappers to use AI coding tools (Claude Code, Codex, Aider, Gemini) with JetBrains AI Platform",
+  "keywords": [
+    "jetbrains",
+    "ai",
+    "claude",
+    "codex",
+    "aider",
+    "gemini",
+    "cli",
+    "openai",
+    "anthropic"
+  ],
+  "author": "Andrii Shchupliak",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashchupliak/jbai-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/ashchupliak/jbai-cli/issues"
+  },
+  "homepage": "https://github.com/ashchupliak/jbai-cli#readme",
+  "bin": {
+    "jbai": "./bin/jbai.js",
+    "jbai-claude": "./bin/jbai-claude.js",
+    "jbai-codex": "./bin/jbai-codex.js",
+    "jbai-aider": "./bin/jbai-aider.js",
+    "jbai-gemini": "./bin/jbai-gemini.js",
+    "jbai-opencode": "./bin/jbai-opencode.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "postinstall": "node lib/postinstall.js",
+    "test": "node bin/jbai.js test"
+  }
+}
